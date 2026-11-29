@@ -22,7 +22,14 @@ Static HTML and CSS, served by GitHub Pages from the root of `main`. No build st
 
 - Every claim on `index.html`, `support.html` and `press.html` matches the build.
 - `privacy-policy.html` matches the build: capture its network traffic on a device, confirm
-  whether iCloud saving shipped, and compare with the App Store privacy label.
+  and compare with the App Store privacy label.
+
+  **iCloud: settled 2026-11-28, no.** The project has no iCloud or CloudKit code anywhere, including the
+  save store on the depth branch, so the policy no longer describes app-level iCloud sync - only Apple's
+  own iPhone backups, which are the user's and not a feature of the game. Unity services are off
+  (`cloudEnabled: 0`, no `cloudProjectId`) and every usage description in the player settings is empty,
+  which is what makes "no analytics" and "asks for no permissions" true rather than hopeful. Re-check all
+  three against the shipping build before submission.
 - Replace `assets/icon.png` with the final app icon.
 
 ## At release
