@@ -126,7 +126,7 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--q
 .prose p, .prose li { color: var(--quiet); }
 .prose p { margin: 0.7em 0; }
 .prose a, .prose strong { color: var(--ink); }
-.prose ul { padding-left: 1.2em; }
+.prose ul, .prose ol { padding-left: 1.2em; }
 .note { font-size: 15px; }
 .contact { background: var(--surface); border-radius: var(--radius); padding: 8px 24px; }
 .contact h2 { margin-top: 0.8em; }
