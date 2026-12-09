@@ -69,8 +69,10 @@ Chairlift, Draw runs, Test new lifts first, Settings). The legal pages follow th
 - **iOS menu names in the crash-log steps** (Analytics Data and so on) are from memory, not from a device in each language.
 - **App Store Connect was not touched.** The per-locale support, privacy and marketing URLs are in `README.md` for you to set.
   The game itself still opens the English support and privacy pages (`FrontEnd.PrivacyUrl`, `FrontEnd.SupportUrl`), and a test ties
-  them to the English URLs, so a Japanese player tapping Privacy Policy in the game lands on English.
-- **`assets/og.png`** has the English words "Draw the trail. Build the lift, tower by tower." in the picture, used for every language. Drawing is a real
+  them to the English URLs, so a Japanese player tapping Privacy Policy in the game lands on English. **For the game repo, not a site
+  change:** the game should open the page of the language it is showing (it already follows `Loc.Language`; the directory names are in
+  the README table), with the English test updated to match.
+- **`assets/og.png`** (kept as is for now, director's ruling) has the English words "Draw the trail. Build the lift, tower by tower." in the picture, used for every language. Drawing is a real
   option (Settings, Draw runs), so it is not false, but it is not what the pages lead with now. A new share card per language was not made.
 - **Screenshots on the home page.** The section links to the App Store page. Real captures from the shipping build can go in the
   commented slot; I did not copy any.
@@ -81,10 +83,9 @@ Chairlift, Draw runs, Test new lifts first, Settings). The legal pages follow th
 
 1. **The store copy says six mountains; the game has 13** (six real, seven generated). `appstore/listing.json`, the locale files and the
    screenshots say "six". The site now says 13. One of them is wrong in public; the build is the authority.
-2. **"A Steam version is planned later"** is on the home, support and press pages in every language and in the privacy policy's "Changes".
-   It is in the game repo as Plan 7 and a proposed price, not in any marketing decision. Keep or cut it.
-3. **Register.** I used the informal form everywhere, as the game and store copy do, including on the legal pages. A native reviewer may
-   want formal (Sie, usted, vous, Lei, 您) there.
+2. **Steam: ruled out, cut.** The director cut every "Steam version planned later" claim (home, support, press, all languages) because no
+   marketing decision backs it. The privacy policy's "Changes" paragraph says "another platform" without naming one.
+3. **Register: informal kept (director's ruling).** The game and store copy use it, and so do the legal pages. A native reviewer may still comment.
 4. **"Loads nothing from other companies"** is true of the pages. The `apple-itunes-app` meta tag makes Safari on iPhone show an App
    Store banner, which Safari fetches from Apple, not the page. I left it, as before.
 5. **Merging publishes everything at once**, including a changed English privacy policy. Read the English privacy page first.

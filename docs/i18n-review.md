@@ -33,8 +33,6 @@ promises; a reader should still confirm that no sentence is stronger or weaker t
 - **"The Colorado Continental Divide"** is written out in each language (Continental Divide, Divisoria Continental, ligne de partage
   des eaux, spartiacque continentale, 大陸分水界, Divisória Continental, 大陆分水岭). Check the form people use.
 - **Text inside `assets/og.png`** is English ("Draw the trail. Build the lift, tower by tower.") in every language. The alt text says so.
-- **Steam.** "A Steam version is planned later" is carried into every language. It is in the English pages today and is not in any
-  marketing decision in the game repo, so the owner should confirm it before a native reviewer is paid to check it.
 
 ## Per language: terms to check
 
@@ -99,5 +97,5 @@ promises; a reader should still confirm that no sentence is stronger or weaker t
 
 ## Not translated on purpose
 
-Chairline, the email address, "Denvered", "Jake Williams", the App Store, iPhone, iCloud, Steam, GitHub, Apple, GDPR / CCPA
+Chairline, the email address, "Denvered", "Jake Williams", the App Store, iPhone, iCloud, GitHub, Apple, GDPR / CCPA
 (localized acronym only), "JetsamEvent", "Analytics Data" and the other iOS names in the first section (translated to the iOS names).
