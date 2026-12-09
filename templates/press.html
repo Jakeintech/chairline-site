@@ -1,0 +1,38 @@
+{{>_header_short}}<main id="main" class="wrap">
+<div class="prose">
+<h1>{{press.h1}}</h1>
+<p>{{press.intro}}</p>
+
+<h2>{{press.line.h}}</h2>
+<p>{{press.line.p}}</p>
+
+<h2>{{press.words.h}}</h2>
+<p>{{press.words.p}}</p>
+
+<h2>{{press.facts.h}}</h2>
+<table class="data facts">
+  <tr><th>{{press.facts.title}}</th><td>{{site.name}}</td></tr>
+  <tr><th>{{press.facts.developer}}</th><td>{{press.facts.developer.v}}</td></tr>
+  <tr><th>{{press.facts.platform}}</th><td>{{press.facts.platform.v}}</td></tr>
+  <tr><th>{{press.facts.status}}</th><td>{{press.facts.status.v}}</td></tr>
+  <tr><th>{{press.facts.model}}</th><td>{{press.facts.model.v}}</td></tr>
+  <tr><th>{{press.facts.genre}}</th><td>{{press.facts.genre.v}}</td></tr>
+  <tr><th>{{press.facts.players}}</th><td>{{press.facts.players.v}}</td></tr>
+  <tr><th>{{press.facts.languages}}</th><td>{{press.facts.languages.v}}</td></tr>
+  <tr><th>{{press.facts.contact}}</th><td>{{press.facts.contact.v}}</td></tr>
+</table>
+
+<h2>{{press.assets.h}}</h2>
+<p>{{press.assets.p}}</p>
+<div class="gallery">
+  <figure><img src="{{@base}}press/chairline-illustration-day.png" width="1600" height="1200" alt="{{common.art_alt|a}}" loading="lazy"><figcaption>{{press.assets.day}}</figcaption></figure>
+  <figure><img src="{{@base}}press/chairline-illustration-dusk.png" width="1600" height="1200" alt="{{press.assets.dusk_alt|a}}" loading="lazy"><figcaption>{{press.assets.dusk}}</figcaption></figure>
+</div>
+<ul>
+  <li><a href="{{@base}}press/chairline-illustration-day.png" download>{{press.assets.dl_day}}</a></li>
+  <li><a href="{{@base}}press/chairline-illustration-dusk.png" download>{{press.assets.dl_dusk}}</a></li>
+  <li><a href="{{@base}}assets/og.png" download>{{press.assets.dl_card}}</a></li>
+  <li><a href="{{@base}}press/chairline-app-icon.png" download>{{press.assets.dl_icon}}</a></li>
+</ul>
+</div>
+</main>

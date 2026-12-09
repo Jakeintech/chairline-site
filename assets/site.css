@@ -1,6 +1,6 @@
 /* Chairline site. A trail map: snow ground, ink type, and the three piste colours a mountain
    marks its runs with, always with their shapes. System type only, so the site asks nothing of
-   any other company. No borders or shadows on blocks; flat fills with a 26px radius. */
+   any other company, in any language (Japanese and Chinese use the system's own CJK faces). No borders or shadows on blocks; flat fills with a 26px radius. */
 
 :root {
   --ground: #EEF4F9;
@@ -13,7 +13,7 @@
   --green: #17804F;
   --brand: #1B5FB4;
   --sky: #CFE4F4;
-  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Sans", "PingFang SC", "Yu Gothic", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --radius: 26px;
   --radius-sm: 16px;
   --gutter: 16px;
@@ -119,6 +119,26 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--q
 .site-foot nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
 .site-foot a:hover, .site-foot a[aria-current] { color: var(--ink); }
 
+/* Languages. The footer switcher, the legal-pages note, and the CJK pages: the region's own system faces first
+   (a Han character differs between Japanese and Chinese), looser leading, no negative tracking, and widths in em
+   because a CJK character is as wide as two "0". */
+.site-foot nav.lang { margin-top: 4px; }
+.site-foot nav.lang a[aria-current] { font-weight: 800; }
+.legal-note { margin: 0 0 12px; }
+:root:lang(ja) {
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans CJK JP", "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
+}
+:root:lang(zh) {
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Segoe UI", Roboto, sans-serif;
+}
+:root:lang(ja) body, :root:lang(zh) body { line-height: 1.75; line-break: strict; }
+:root:lang(ja) h1, :root:lang(ja) h2, :root:lang(ja) h3, :root:lang(zh) h1, :root:lang(zh) h2, :root:lang(zh) h3 { letter-spacing: 0; }
+:root:lang(ja) h1, :root:lang(zh) h1 { line-height: 1.2; }
+:root:lang(ja) .lede, :root:lang(zh) .lede { max-width: 26em; }
+:root:lang(ja) .fine, :root:lang(zh) .fine, :root:lang(ja) .slot p, :root:lang(zh) .slot p { max-width: 34em; }
+:root:lang(ja) .closing h2, :root:lang(zh) .closing h2 { max-width: 16em; }
+:root:lang(ja) .prose, :root:lang(zh) .prose { max-width: 40em; }
+
 /* Support, press, privacy, terms, 404 */
 .prose { max-width: 68ch; padding-bottom: 24px; }
 .prose h1 { font-size: clamp(34px, 5.4vw, 48px); margin: 22px 0 18px; }
@@ -136,6 +156,7 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--q
 .data th { font-weight: 800; }
 .data tr:last-child th, .data tr:last-child td { border-bottom: 0; }
 .data td { color: var(--quiet); overflow-wrap: anywhere; }
+.data td:first-child { overflow-wrap: break-word; }
 @media (max-width: 560px) {
   .data:not(.facts) tr:first-child { display: none; }
   .data:not(.facts) tr, .data:not(.facts) td { display: block; }

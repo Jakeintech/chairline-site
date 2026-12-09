@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{@lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{@title}}</title>
+<meta name="apple-itunes-app" content="app-id=6840454168">
+<meta name="description" content="{{@desc}}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EEF4F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1C2B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{{@base}}assets/icon.png">
+<link rel="apple-touch-icon" href="{{@base}}assets/icon.png">
+<link rel="canonical" href="{{@url}}">
+{{@alternates}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{site.name|a}}">
+<meta property="og:title" content="{{@ogtitle}}">
+<meta property="og:description" content="{{@ogdesc}}">
+<meta property="og:image" content="https://jakeintech.github.io/chairline-site/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{site.og_alt|a}}">
+<meta property="og:url" content="{{@url}}">
+{{@og_locale}}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{@ogtitle}}">
+<meta name="twitter:description" content="{{@ogdesc}}">
+<meta name="twitter:image" content="https://jakeintech.github.io/chairline-site/assets/og.png">
+<meta name="twitter:image:alt" content="{{site.og_alt|a}}">
+<link rel="stylesheet" href="{{@base}}assets/site.css">
+{{@extra_head}}</head>
+<body>
+<a class="skip" href="#main">{{common.skip}}</a>
+

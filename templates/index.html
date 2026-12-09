@@ -1,0 +1,151 @@
+<header class="wrap site-head">
+  <a class="brand" href="./" aria-label="{{common.home_aria|a}}"><img src="{{@base}}assets/icon.png" alt="" width="34" height="34">Chairline</a>
+  <nav class="site-nav" aria-label="{{common.nav_aria|a}}">
+    <a href="#mountain">{{index.nav.mountain}}</a>
+    <a href="#lift">{{index.nav.lift}}</a>
+    <a href="#skiers">{{index.nav.skiers}}</a>
+    <a href="#business">{{index.nav.business}}</a>
+    <a href="#once">{{index.nav.once}}</a>
+    <a href="support.html">{{common.support}}</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="label">{{site.name}}</p>
+      <h1 id="hero-title"><span class="line">{{index.hero.l1}}</span> <span class="line">{{index.hero.l2}}</span> <span class="line">{{index.hero.l3}}</span></h1>
+      <p class="lede">{{index.hero.lede}}</p>
+      <div class="cta">
+        <a class="btn" href="https://apps.apple.com/app/id6840454168">{{common.store}}</a>
+        <a class="btn ghost" href="#mountain">{{index.hero.see}}</a>
+      </div>
+      <p class="fine">{{index.hero.fine}}</p>
+    </div>
+    <figure>
+      <div class="art-frame"><img src="{{@base}}assets/mountain.svg" width="1200" height="900" alt="{{common.art_alt|a}}"></div>
+      <figcaption>{{index.hero.caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="mountain" aria-labelledby="mountain-title">
+  <div class="wrap">
+    <h2 id="mountain-title">{{index.mountain.title}}</h2>
+    <p class="sub">{{index.mountain.sub}}</p>
+    <div class="cards three">
+      <div class="card">
+        <svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="var(--green)"/></svg>
+        <h3>{{index.mountain.c1.h}}</h3>
+        <p>{{index.mountain.c1.p}}</p>
+      </div>
+      <div class="card">
+        <svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="3" width="28" height="28" rx="3" fill="var(--brand)"/></svg>
+        <h3>{{index.mountain.c2.h}}</h3>
+        <p>{{index.mountain.c2.p}}</p>
+      </div>
+      <div class="card">
+        <svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1 L31 17 L17 33 L3 17 Z" fill="var(--ink)"/></svg>
+        <h3>{{index.mountain.c3.h}}</h3>
+        <p>{{index.mountain.c3.p}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="lift" aria-labelledby="lift-title">
+  <div class="wrap">
+    <h2 id="lift-title">{{index.lift.title}}</h2>
+    <p class="sub">{{index.lift.sub}}</p>
+    <ol class="cards four">
+      <li class="card"><span class="step">1</span><h3>{{index.lift.s1.h}}</h3><p>{{index.lift.s1.p}}</p></li>
+      <li class="card"><span class="step">2</span><h3>{{index.lift.s2.h}}</h3><p>{{index.lift.s2.p}}</p></li>
+      <li class="card"><span class="step">3</span><h3>{{index.lift.s3.h}}</h3><p>{{index.lift.s3.p}}</p></li>
+      <li class="card"><span class="step">4</span><h3>{{index.lift.s4.h}}</h3><p>{{index.lift.s4.p}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="skiers" aria-labelledby="skiers-title">
+  <div class="wrap">
+    <h2 id="skiers-title">{{index.skiers.title}}</h2>
+    <p class="sub">{{index.skiers.sub}}</p>
+    <div class="cards two">
+      <div class="card">
+        <h3>{{index.skiers.c1.h}}</h3>
+        <p>{{index.skiers.c1.p}}</p>
+      </div>
+      <div class="card">
+        <h3>{{index.skiers.c2.h}}</h3>
+        <p>{{index.skiers.c2.p}}</p>
+      </div>
+      <div class="card">
+        <h3>{{index.skiers.c3.h}}</h3>
+        <p>{{index.skiers.c3.p}}</p>
+      </div>
+      <div class="card">
+        <h3>{{index.skiers.c4.h}}</h3>
+        <p>{{index.skiers.c4.p}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="business" aria-labelledby="business-title">
+  <div class="wrap">
+    <h2 id="business-title">{{index.business.title}}</h2>
+    <p class="sub">{{index.business.sub}}</p>
+    <div class="cards four">
+      <div class="card"><h3>{{index.business.c1.h}}</h3><p>{{index.business.c1.p}}</p></div>
+      <div class="card"><h3>{{index.business.c2.h}}</h3><p>{{index.business.c2.p}}</p></div>
+      <div class="card"><h3>{{index.business.c3.h}}</h3><p>{{index.business.c3.p}}</p></div>
+      <div class="card"><h3>{{index.business.c4.h}}</h3><p>{{index.business.c4.p}}</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCREENSHOTS
+     The game's screenshots are on its App Store page, and this page links there.
+     To show captures here, put real captures from the shipping build in assets/ and add:
+       <div class="shots"><img src="assets/01_name.png" alt="..." width="716" height="330" loading="lazy"> ...</div>
+     Only real captures go here. No renders, no concept art, no device frames around art. -->
+<section class="section" id="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <h2 id="screens-title">{{index.screens.title}}</h2>
+    <div class="slot">
+      <p><strong>{{index.screens.strong}}</strong> {{index.screens.text}}</p>
+      <div class="cta center"><a class="btn ghost" href="https://apps.apple.com/app/id6840454168">{{common.store}}</a></div>
+    </div>
+    <p class="fine">{{index.screens.fine}}</p>
+  </div>
+</section>
+
+<section class="section" id="once" aria-labelledby="once-title">
+  <div class="wrap">
+    <h2 id="once-title">{{index.once.title}}</h2>
+    <div class="panel">
+      <h3>{{index.once.h}}</h3>
+      <ul>
+        <li>{{index.once.l1}}</li>
+        <li>{{index.once.l2}}</li>
+        <li>{{index.once.l3}}</li>
+        <li>{{index.once.l4}}</li>
+      </ul>
+      <p class="fine">{{index.once.fine}}</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <div class="wrap">
+    <h2 id="closing-title">{{index.closing.title}}</h2>
+    <div class="cta center">
+      <a class="btn" href="press.html">{{common.presskit}}</a>
+      <a class="btn ghost" href="support.html">{{common.support}}</a>
+    </div>
+  </div>
+</section>
+
+</main>

@@ -1,0 +1,10 @@
+[
+  {"code": "en",      "dir": "",        "name": "English",           "hreflang": "en",      "og_locale": "en_US"},
+  {"code": "de",      "dir": "de",      "name": "Deutsch",           "hreflang": "de",      "og_locale": "de_DE"},
+  {"code": "es",      "dir": "es",      "name": "Español",           "hreflang": "es",      "og_locale": "es_ES"},
+  {"code": "fr",      "dir": "fr",      "name": "Français",          "hreflang": "fr",      "og_locale": "fr_FR"},
+  {"code": "it",      "dir": "it",      "name": "Italiano",          "hreflang": "it",      "og_locale": "it_IT"},
+  {"code": "ja",      "dir": "ja",      "name": "日本語",              "hreflang": "ja",      "og_locale": "ja_JP"},
+  {"code": "pt-BR",   "dir": "pt-br",   "name": "Português (Brasil)", "hreflang": "pt-BR",   "og_locale": "pt_BR"},
+  {"code": "zh-Hans", "dir": "zh-hans", "name": "简体中文",            "hreflang": "zh-Hans", "og_locale": "zh_CN"}
+]
