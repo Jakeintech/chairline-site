@@ -1,8 +1,483 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jakeintech.github.io/chairline-site/</loc></url>
-  <url><loc>https://jakeintech.github.io/chairline-site/support.html</loc></url>
-  <url><loc>https://jakeintech.github.io/chairline-site/press.html</loc></url>
-  <url><loc>https://jakeintech.github.io/chairline-site/privacy-policy.html</loc></url>
-  <url><loc>https://jakeintech.github.io/chairline-site/terms-of-service.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/de/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/es/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/fr/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/it/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ja/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/pt-br/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/zh-hans/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/support.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/de/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/es/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/fr/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/it/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ja/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/pt-br/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/zh-hans/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/press.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/press.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/de/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/es/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/fr/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/it/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ja/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/de/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/es/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/fr/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/it/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ja/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jakeintech.github.io/chairline-site/fr/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jakeintech.github.io/chairline-site/it/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jakeintech.github.io/chairline-site/ja/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jakeintech.github.io/chairline-site/pt-br/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
+  </url>
 </urlset>
