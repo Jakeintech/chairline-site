@@ -100,6 +100,7 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--q
 .slot { border: 2px dashed var(--line); border-radius: var(--radius); padding: 44px 26px; text-align: center; }
 .slot p { margin: 0 auto; max-width: 52ch; color: var(--quiet); }
 .slot strong { display: block; color: var(--ink); font-size: 20px; }
+.slot .cta { margin-top: 20px; }
 .shots { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 760px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .shots img { border-radius: var(--radius-sm); }
