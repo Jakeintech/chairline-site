@@ -44,6 +44,16 @@ PAGES = [
     ("terms", "terms-of-service.html"),
 ]
 LEGAL = ("privacy", "terms")
+# English-only pages: written in English straight into templates/<id>.html (no string keys), so they need no
+# translation. They are built for English only, listed in the sitemap, and carry no hreflang alternates.
+EN_ONLY = [("how", "how-chairline-plays.html")]
+EN_ONLY_META = {
+    "how": {
+        "title": "How Chairline plays: a 3D ski resort tycoon for iPhone",
+        "desc": "Real captures from Chairline: build lifts, runs, roads and a base village, set prices and read what guests think. Pay once, no ads, plays offline.",
+        "og": "assets/og-how.jpg",
+    },
+}
 MAIL_SUBJECT = {
     "support": "Chairline support",
     "crash": "Chairline crash",
@@ -51,8 +61,25 @@ MAIL_SUBJECT = {
     "privacy": "Chairline privacy",
     "terms": "Chairline",
 }
+# Apple counts a campaign token (ct) only when the link also carries the provider token (pt). Read pt once in App
+# Store Connect (Apps > Analytics > Acquisition > Campaigns, "Generate a campaign link"), put it here, rebuild.
+PT = ""
+CHAIRLINE_ID = "6840454168"
+SNOWLINE_ID = "6834599728"
+SNOWLINE_PUZZLE_PPID = "83811722-57b2-4877-b52c-92951601dca7"  # Snowline custom page "Puzzle Planners"
+
+
+def store_link(app_id, ct, ppid=None):
+    """App Store link with an optional custom product page and a campaign token (and pt once it is set)."""
+    query = (["pt=" + PT] if PT else []) + (["ppid=" + ppid] if ppid else []) + ["ct=" + ct]
+    return "https://apps.apple.com/app/id%s?%s" % (app_id, "&amp;".join(query))
+
+
 EXTERNAL = {
-    "appstore": "https://apps.apple.com/app/id6840454168",
+    "appstore": store_link(CHAIRLINE_ID, "cl-site"),
+    "snowline": store_link(SNOWLINE_ID, "cl-site-snowline", SNOWLINE_PUZZLE_PPID),
+    "versus": "https://jakeintech.github.io/snowline-site/snowline-or-chairline.html",
+    "howplays": "https://jakeintech.github.io/chairline-site/how-chairline-plays.html",
     "refund": "https://reportaproblem.apple.com",
     "apple_privacy": "https://www.apple.com/legal/privacy/",
     "github_privacy": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
@@ -86,7 +113,7 @@ def esc(text, quote=False):
 
 
 def page_file(page_id):
-    return dict(PAGES)[page_id]
+    return dict(PAGES + EN_ONLY)[page_id]
 
 
 def page_href(page_id):
@@ -159,12 +186,14 @@ class Renderer:
             english = self.languages[0]
             return '<a href="%s" hreflang="en" lang="en">%s</a>' % (
                 relative_page(self.lang, english, self.page), esc(label))
-        if target in dict(PAGES):
+        if target in dict(PAGES + EN_ONLY):
             return '<a href="%s">%s</a>' % (page_href(target), esc(label))
         raise BuildError("unknown link target %r" % target)
 
     # ---- computed values
     def head_alternates(self):
+        if self.page in dict(EN_ONLY):
+            return '<link rel="alternate" hreflang="en" href="%s">' % page_url(self.lang, self.page)
         lines = []
         for lang in self.languages:
             lines.append('<link rel="alternate" hreflang="%s" href="%s">' % (lang["hreflang"], page_url(lang, self.page)))
@@ -203,7 +232,7 @@ class Renderer:
         for lang in self.languages:
             current = ' aria-current="true"' if lang is self.lang else ""
             lines.append('    <a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (
-                relative_page(self.lang, lang, self.page), lang["hreflang"], lang["hreflang"], current, esc(lang["name"])))
+                relative_page(self.lang, lang, "index" if self.page in dict(EN_ONLY) else self.page), lang["hreflang"], lang["hreflang"], current, esc(lang["name"])))
         lines.append("  </nav>")
         return "\n".join(lines) + "\n"
 
@@ -218,6 +247,15 @@ class Renderer:
             return self.lang["hreflang"]
         if name == "base":
             return "../" if self.lang["dir"] else ""
+        if page in EN_ONLY_META and name in ("title", "desc", "ogtitle", "ogdesc"):
+            meta = EN_ONLY_META[page]
+            return esc(meta["title"] if name in ("title", "ogtitle") else meta["desc"], name != "title")
+        if name == "ogimage":
+            return SITE + (EN_ONLY_META[page]["og"] if page in EN_ONLY_META else "assets/og.png")
+        if name == "store":
+            return store_link(CHAIRLINE_ID, "cl-site-" + page)
+        if name == "store_tycoon":
+            return store_link(CHAIRLINE_ID, "cl-site-" + page, "96847afe-c592-4a64-a7eb-921bbfef60e0")
         if name == "title":
             return esc(self.get(page + ".title"))
         if name == "desc":
@@ -284,6 +322,10 @@ def sitemap(languages):
                 lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (other["hreflang"], page_url(other, page_id)))
             lines.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % page_url(languages[0], page_id))
             lines.append("  </url>")
+    for page_id, _ in EN_ONLY:
+        lines.append("  <url>")
+        lines.append("    <loc>%s</loc>" % page_url(languages[0], page_id))
+        lines.append("  </url>")
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"
 
@@ -298,7 +340,7 @@ def build_all(only=None):
             continue
         strings = english if lang is languages[0] else load_strings(lang["code"])
         renderer = Renderer(languages, lang, strings, english)
-        for page_id, _ in PAGES:
+        for page_id, _ in PAGES + (EN_ONLY if lang is languages[0] else []):
             files[out_path(lang, page_id)] = renderer.render(page_id)
         unused = sorted(set(strings) - renderer.used - ({"common.english_governs"} if lang is languages[0] else set()))
         if unused:

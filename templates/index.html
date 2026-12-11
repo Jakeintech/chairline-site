@@ -19,7 +19,7 @@
       <h1 id="hero-title"><span class="line">{{index.hero.l1}}</span> <span class="line">{{index.hero.l2}}</span> <span class="line">{{index.hero.l3}}</span></h1>
       <p class="lede">{{index.hero.lede}}</p>
       <div class="cta">
-        <a class="btn" href="https://apps.apple.com/app/id6840454168">{{common.store}}</a>
+        <a class="btn" href="{{@store}}">{{common.store}}</a>
         <a class="btn ghost" href="#mountain">{{index.hero.see}}</a>
       </div>
       <p class="fine">{{index.hero.fine}}</p>
@@ -116,9 +116,17 @@
     <h2 id="screens-title">{{index.screens.title}}</h2>
     <div class="slot">
       <p><strong>{{index.screens.strong}}</strong> {{index.screens.text}}</p>
-      <div class="cta center"><a class="btn ghost" href="https://apps.apple.com/app/id6840454168">{{common.store}}</a></div>
+      <div class="cta center"><a class="btn ghost" href="{{@store}}">{{common.store}}</a></div>
     </div>
     <p class="fine">{{index.screens.fine}}</p>
+  </div>
+</section>
+
+<section class="section" id="snowline" aria-labelledby="snowline-title">
+  <div class="wrap">
+    <h2 id="snowline-title">{{index.sibling.title}}</h2>
+    <p class="sub">{{index.sibling.text}}</p>
+    <p class="sub">{{index.sibling.links}}</p>
   </div>
 </section>
 

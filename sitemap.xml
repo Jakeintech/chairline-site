@@ -480,4 +480,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://jakeintech.github.io/chairline-site/zh-hans/terms-of-service.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jakeintech.github.io/chairline-site/terms-of-service.html"/>
   </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/how-chairline-plays.html</loc>
+  </url>
 </urlset>

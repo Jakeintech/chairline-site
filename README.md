@@ -66,6 +66,15 @@ Change a sentence: edit its key in `i18n/en.json`, run `python3 tools/build.py`,
 4. `python3 tools/build.py && python3 tools/check.py`, look at the pages, add the language to `docs/i18n-review.md`, and add the
    row to the table above.
 
+## Campaign links and English-only pages (2026-12-11)
+
+- Every App Store link is made by `store_link()` in `tools/build.py` and carries a campaign token (`ct=cl-site-*`).
+  Apple counts `ct` only with the provider token `pt`: read it once in App Store Connect (Apps > Analytics >
+  Acquisition > Campaigns), set `PT = "..."` at the top of `tools/build.py`, and rebuild. That is the whole change.
+- `EN_ONLY` in `tools/build.py` lists pages written in English straight into their template, with no string keys
+  (`how-chairline-plays.html`, real captures of the game). They are built for English only, are in the sitemap, and
+  carry no hreflang alternates. Captures must come from the game, captioned as captures.
+
 ## Rules
 
 - No price anywhere. The check fails on one.

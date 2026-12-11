@@ -99,3 +99,10 @@ promises; a reader should still confirm that no sentence is stronger or weaker t
 
 Chairline, the email address, "Denvered", "Jake Williams", the App Store, iPhone, iCloud, GitHub, Apple, GDPR / CCPA
 (localized acronym only), "JetsamEvent", "Analytics Data" and the other iOS names in the first section (translated to the iOS names).
+
+## Added 2026-12-11: the Snowline section on the home page
+
+Three keys, `index.sibling.title`, `index.sibling.text`, `index.sibling.links`, written in English and translated
+without a native reader (machine-assisted, checked only against the glossary terms above). They point to Snowline,
+the sister game, and to two English-only pages (`how-chairline-plays.html` here, the Snowline or Chairline page on
+snowline-site), which the link text says are in English. Read them with the rest of each language.
