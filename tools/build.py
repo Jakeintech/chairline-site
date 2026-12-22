@@ -50,7 +50,7 @@ EN_ONLY = [("how", "how-chairline-plays.html")]
 EN_ONLY_META = {
     "how": {
         "title": "How Chairline plays: a 3D ski resort tycoon for iPhone",
-        "desc": "Real captures from Chairline: build lifts, runs, roads and a base village, set prices and read what guests think. Pay once, no ads, plays offline.",
+        "desc": "Real captures from Chairline: build lifts, runs, roads and a base village, set prices and read what guests think. Free to start, no ads, plays offline.",
         "og": "assets/og-how.jpg",
     },
 }
