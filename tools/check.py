@@ -15,11 +15,13 @@ Checks:
      and no script src at all
   7. translated legal pages carry the "English governs" line
   8. the English pages equal tools/baseline-en/ apart from the additions i18n makes (hreflang, og:locale, switcher)
+     (the English-only guides get checks 4 to 6 as far as they apply, plus one h1 and JSON-LD that parses)
   9. site rules: no price anywhere, the illustration disclaimer on every page, no tool attribution in any file
 """
 from __future__ import annotations
 
 import difflib
+import json
 import re
 import sys
 from html.parser import HTMLParser
@@ -243,6 +245,27 @@ def check_pages(languages):
     return pages
 
 
+def check_english_only(english):
+    """The guides: well formed, one h1, and FAQ data that parses. Links, loads and prices are checked with the rest."""
+    pages = {}
+    for page_id, _ in build.EN_ONLY:
+        path = build.out_path(english, page_id)
+        if not path.exists():
+            continue
+        page = parse(path)
+        pages[path] = (english, page_id, page)
+        for error in page.errors:
+            fail("%s: not well formed: %s" % (rel(path), error))
+        if sum(tag == "h1" for tag, _ in page.tags) != 1:
+            fail(rel(path) + ": needs exactly one h1")
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', path.read_text(encoding="utf-8"), re.S):
+            try:
+                json.loads(block)
+            except ValueError as error:
+                fail("%s: JSON-LD does not parse: %s" % (rel(path), error))
+    return pages
+
+
 def check_links(pages):
     docs = {}
     for path, (_, _, page) in pages.items():
@@ -368,10 +391,11 @@ def main(argv):
     check_layout(languages)
     check_tables(languages)
     pages = check_pages(languages)
-    check_links(pages)
-    check_no_external_loads(pages)
+    english_only = check_english_only(languages[0])
+    check_links({**pages, **english_only})
+    check_no_external_loads({**pages, **english_only})
     check_english(accept)
-    check_rules(pages)
+    check_rules({**pages, **english_only})
     if failures:
         for message in failures:
             print("FAIL " + message)

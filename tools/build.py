@@ -46,12 +46,74 @@ PAGES = [
 LEGAL = ("privacy", "terms")
 # English-only pages: written in English straight into templates/<id>.html (no string keys), so they need no
 # translation. They are built for English only, listed in the sitemap, and carry no hreflang alternates.
-EN_ONLY = [("how", "how-chairline-plays.html")]
+# A page's "faq" is the one source of its visible questions ({{@faq}}) and its FAQPage JSON-LD, so they always match.
+# "list" and "blurb" are its entry on the home page and in the other guides' "More guides" list.
+EN_ONLY = [
+    ("how", "how-chairline-plays.html"),
+    ("tycoon", "ski-resort-tycoon-not-idle.html"),
+    ("layout", "how-to-lay-out-a-ski-resort.html"),
+    ("day", "how-a-ski-resort-works.html"),
+    ("paidonce", "tycoon-games-no-ads-no-in-app-purchases.html"),
+]
 EN_ONLY_META = {
+    "tycoon": {
+        "title": "Is there a ski resort tycoon that isn't an idle game?",
+        "desc": "Yes: Chairline, a 3D ski resort management game for iPhone. What idle means, how to spot it before you download, and how to fix a resort that's going wrong.",
+        "og": "assets/og-how.jpg",
+        "list": "Is there a ski resort tycoon that isn't an idle game?",
+        "blurb": "What idle means, how to spot it, and what you do instead.",
+        "faq": [
+            ("Does the resort earn money while the game is closed?", "No. The clock only runs while you play. Your resort is saved when you leave, and it's just as you left it when you come back."),
+            ("Are there timers or energy?", "No. Nothing asks you to wait or to pay to skip. You can change how fast time runs with the speed button."),
+            ("Can I build without worrying about money?", "Yes. Sandbox gives you unlimited money and no goal."),
+            ("Does Chairline run on iPad or Android?", "It's made for iPhone, played in landscape, on iOS 18 or later. There's no Android version."),
+        ],
+    },
+    "layout": {
+        "title": "How do you lay out a ski resort? Base, lifts and runs",
+        "desc": "Start with a flat base, give beginners their own slope, then place lifts and runs. The order that works, how to work out what a lift can carry, and common mistakes.",
+        "og": "assets/og-how.jpg",
+        "list": "How do you lay out a ski resort?",
+        "blurb": "Base, beginner slope, lifts, runs and roads, in the order that works.",
+        "faq": [
+            ("Should I plan the lifts or the runs first?", "Plan them together, but start with the run. Decide what you want people to ski, then put the bottom of the lift where those runs end and the top where they begin."),
+            ("How many runs should one lift serve?", "At least two, and one of them easy. That spreads people out on the way down, and nobody gets stuck at the top."),
+            ("Does a faster chairlift carry more people?", "Not always. What counts is how many seats leave each hour. Many fast lifts space their chairs further apart, so the ride is shorter but the line can be just as long."),
+            ("Can I change the mountain itself in Chairline?", "Yes. You can raise, lower, smooth and flatten the ground, and dig a pond that freezes over."),
+        ],
+    },
+    "day": {
+        "title": "How does a ski resort work, hour by hour?",
+        "desc": "Groomers at night, lift checks at dawn, patrol all day. What happens at a ski resort hour by hour, how grooming is planned, and how a tycoon game shows it.",
+        "og": "assets/og-how.jpg",
+        "list": "How does a ski resort work, hour by hour?",
+        "blurb": "Groomers at night, lift checks at dawn, and patrol all day.",
+        "faq": [
+            ("Why is freshly groomed snow called corduroy?", "Because it looks like the fabric. The machine behind the snowcat leaves neat, narrow ridges as it smooths the snow."),
+            ("Why do resorts leave some runs ungroomed?", "Partly because there's only so much time in a night, and partly because some skiers want them that way. Moguls and untouched powder are what they came for."),
+            ("What is last chair?", "The last time you can get on a lift that day. Patrol then checks the runs so nobody is left on the mountain."),
+            ("Can you ski at night in Chairline?", "Yes. Put floodlights on a run and it stays open until 9 PM. Runs without lights close at 4:30."),
+        ],
+    },
+    "paidonce": {
+        "title": "Are there tycoon games with no ads or in-app purchases?",
+        "desc": "Yes, but you usually pay for them up front. Four tycoon games for iPhone, what each App Store page says about purchases, and how to check any game yourself.",
+        "og": "assets/og-how.jpg",
+        "list": "Are there tycoon games with no ads or in-app purchases?",
+        "blurb": "Four to look at, and how to check any game before you pay.",
+        "faq": [
+            ("Does Chairline have a subscription?", "No. You buy it once. There are no ads, no in-app purchases and no subscription."),
+            ("Are all the mountains included?", "Yes. All thirteen mountains are in the game you buy."),
+            ("Can I share it with my family?", "Yes. Its App Store page lists Family Sharing, so up to six family members can use it when Family Sharing is on."),
+            ("Can I try it before I buy it?", "There's no free trial. Look at the screenshots and our captures first. If a game isn't what you expected, you can ask Apple for a refund, and Apple decides."),
+        ],
+    },
     "how": {
         "title": "How Chairline plays: a 3D ski resort tycoon for iPhone",
         "desc": "Real captures from Chairline: build lifts, runs, roads and a base village, set prices and read what guests think. Pay once, no ads, plays offline.",
         "og": "assets/og-how.jpg",
+        "list": "How Chairline plays",
+        "blurb": "Seven steps, in captures from the game.",
     },
 }
 MAIL_SUBJECT = {
@@ -66,6 +128,14 @@ MAIL_SUBJECT = {
 PT = ""
 CHAIRLINE_ID = "6840454168"
 SNOWLINE_ID = "6834599728"
+CHAIRLINE_PPIDS = {  # approved custom product pages, read from App Store Connect on December 23, 2026
+    "tycoon": "96847afe-c592-4a64-a7eb-921bbfef60e0",
+    "builders": "e60ab72b-4fc5-4133-99c4-9530441f778e",
+    "season": "bae395e6-5f62-46f0-a1a3-77825b2f132e",
+    "just": "1702b037-84f3-490b-bc8d-75ca96059aad",
+}
+# When a page last changed, for the sitemap: (language directory, page id). Pages not listed carry no date.
+LASTMOD = {("", page_id): "2026-12-23" for page_id in ["index"] + [p for p, _ in EN_ONLY]}
 SNOWLINE_PUZZLE_PPID = "83811722-57b2-4877-b52c-92951601dca7"  # Snowline custom page "Puzzle Planners"
 
 
@@ -227,6 +297,38 @@ class Renderer:
         body = json.dumps(data, indent=2, ensure_ascii=False)
         return '<script type="application/ld+json">\n%s\n</script>\n' % body.replace("</", "<\\/")
 
+    def faq_ld(self):
+        faq = EN_ONLY_META.get(self.page, {}).get("faq")
+        if not faq:
+            return ""
+        data = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq
+            ],
+        }
+        body = json.dumps(data, indent=2, ensure_ascii=False)
+        return '<script type="application/ld+json">\n%s\n</script>\n' % body.replace("</", "<\\/")
+
+    def guides(self):
+        """The home page's list of guides. English only, because the guides are."""
+        if self.lang["dir"]:
+            return ""
+        cards = "".join(
+            '      <li class="card"><h3><a href="%s">%s</a></h3><p>%s</p></li>\n'
+            % (name, esc(EN_ONLY_META[page_id]["list"]), esc(EN_ONLY_META[page_id]["blurb"]))
+            for page_id, name in EN_ONLY)
+        return ('<section class="section" id="guides" aria-labelledby="guides-title">\n  <div class="wrap">\n'
+                '    <h2 id="guides-title">Questions people ask</h2>\n'
+                '    <p class="sub">About ski resorts, tycoon games and this one.</p>\n'
+                '    <ul class="cards three">\n%s    </ul>\n  </div>\n</section>\n\n') % cards
+
+    def more_guides(self):
+        items = "".join('  <li><a href="%s">%s</a></li>\n' % (name, esc(EN_ONLY_META[page_id]["list"]))
+                        for page_id, name in EN_ONLY if page_id != self.page)
+        return "<h2>More guides</h2>\n<ul>\n%s</ul>" % items
+
     def switcher(self):
         lines = ['  <nav class="lang" aria-label="%s">' % esc(self.get("common.lang_aria"), True)]
         for lang in self.languages:
@@ -254,8 +356,14 @@ class Renderer:
             return SITE + (EN_ONLY_META[page]["og"] if page in EN_ONLY_META else "assets/og.png")
         if name == "store":
             return store_link(CHAIRLINE_ID, "cl-site-" + page)
-        if name == "store_tycoon":
-            return store_link(CHAIRLINE_ID, "cl-site-" + page, "96847afe-c592-4a64-a7eb-921bbfef60e0")
+        if name.startswith("store_") and name[6:] in CHAIRLINE_PPIDS:
+            return store_link(CHAIRLINE_ID, "cl-site-" + page, CHAIRLINE_PPIDS[name[6:]])
+        if name == "guides":
+            return self.guides()
+        if name == "more_guides":
+            return self.more_guides()
+        if name == "faq":
+            return "\n".join("<h3>%s</h3>\n<p>%s</p>" % (esc(q), esc(a)) for q, a in EN_ONLY_META[page]["faq"])
         if name == "title":
             return esc(self.get(page + ".title"))
         if name == "desc":
@@ -273,7 +381,7 @@ class Renderer:
         if name == "og_locale":
             return self.og_locale()
         if name == "extra_head":
-            return self.json_ld() if page == "index" else ""
+            return self.json_ld() if page == "index" else self.faq_ld()
         if name == "switcher":
             return self.switcher()
         if name == "legal_note":
@@ -318,6 +426,8 @@ def sitemap(languages):
         for lang in languages:
             lines.append("  <url>")
             lines.append("    <loc>%s</loc>" % page_url(lang, page_id))
+            if (lang["dir"], page_id) in LASTMOD:
+                lines.append("    <lastmod>%s</lastmod>" % LASTMOD[(lang["dir"], page_id)])
             for other in languages:
                 lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (other["hreflang"], page_url(other, page_id)))
             lines.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % page_url(languages[0], page_id))
@@ -325,6 +435,7 @@ def sitemap(languages):
     for page_id, _ in EN_ONLY:
         lines.append("  <url>")
         lines.append("    <loc>%s</loc>" % page_url(languages[0], page_id))
+        lines.append("    <lastmod>%s</lastmod>" % LASTMOD[("", page_id)])
         lines.append("  </url>")
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"

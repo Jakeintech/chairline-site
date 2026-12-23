@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jakeintech.github.io/chairline-site/</loc>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://jakeintech.github.io/chairline-site/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://jakeintech.github.io/chairline-site/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://jakeintech.github.io/chairline-site/es/"/>
@@ -482,5 +483,22 @@
   </url>
   <url>
     <loc>https://jakeintech.github.io/chairline-site/how-chairline-plays.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/ski-resort-tycoon-not-idle.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/how-to-lay-out-a-ski-resort.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/how-a-ski-resort-works.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://jakeintech.github.io/chairline-site/tycoon-games-no-ads-no-in-app-purchases.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

@@ -72,8 +72,13 @@ Change a sentence: edit its key in `i18n/en.json`, run `python3 tools/build.py`,
   Apple counts `ct` only with the provider token `pt`: read it once in App Store Connect (Apps > Analytics >
   Acquisition > Campaigns), set `PT = "..."` at the top of `tools/build.py`, and rebuild. That is the whole change.
 - `EN_ONLY` in `tools/build.py` lists pages written in English straight into their template, with no string keys
-  (`how-chairline-plays.html`, real captures of the game). They are built for English only, are in the sitemap, and
+  (`how-chairline-plays.html` and the guides). They are built for English only, are in the sitemap, and
   carry no hreflang alternates. Captures must come from the game, captioned as captures.
+- Each guide's title, description, questions and home page blurb are in `EN_ONLY_META`. The questions are printed on the
+  page and in its FAQPage data from that one list. The English home page links every guide (`{{@guides}}`).
+- When a page changes, update its date in `LASTMOD` in `tools/build.py`.
+- `tycoon-games-no-ads-no-in-app-purchases.html` says what other games' App Store pages said on December 23, 2026. Read them
+  again before changing it, and rewrite that page if Chairline's own price model ever changes.
 
 ## Rules
 
