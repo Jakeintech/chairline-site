@@ -156,7 +156,7 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--q
 .data th, .data td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
 .data th { font-weight: 800; }
 .data tr:last-child th, .data tr:last-child td { border-bottom: 0; }
-.data td { color: var(--quiet); overflow-wrap: anywhere; }
+.data td { color: var(--quiet); overflow-wrap: break-word; }
 .data td:first-child { overflow-wrap: break-word; }
 @media (max-width: 560px) {
   .data:not(.facts) tr:first-child { display: none; }
