@@ -106,3 +106,9 @@ Three keys, `index.sibling.title`, `index.sibling.text`, `index.sibling.links`, 
 without a native reader (machine-assisted, checked only against the glossary terms above). They point to Snowline,
 the sister game, and to two English-only pages (`how-chairline-plays.html` here, the Snowline or Chairline page on
 snowline-site), which the link text says are in English. Read them with the rest of each language.
+
+## Free-start copy (2026-12-22)
+
+The free start, Full Game and Season Pass strings (`index.once.*`, `support.buy.*`, `terms.purchase.*`, `terms.not.p`,
+`press.facts.model.v`) are machine-assisted in all seven languages. A native reader should check the name of the Season Pass
+in each language against the name used in the game and in App Store Connect.
