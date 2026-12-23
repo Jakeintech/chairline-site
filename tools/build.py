@@ -66,7 +66,7 @@ EN_ONLY_META = {
             ("Does the resort earn money while the game is closed?", "No. The clock only runs while you play. Your resort is saved when you leave, and it's just as you left it when you come back."),
             ("Are there timers or energy?", "No. Nothing asks you to wait or to pay to skip. You can change how fast time runs with the speed button."),
             ("Can I build without worrying about money?", "Yes. Sandbox gives you unlimited money and no goal."),
-            ("Does Chairline run on iPad or Android?", "It's made for iPhone, played in landscape, on iOS 18 or later. There's no Android version."),
+            ("Does Chairline run on iPad or Android?", "It's designed for iPhone, played in landscape, on iOS 18 or later. There's no iPad layout and no Android version."),
         ],
     },
     "layout": {
@@ -77,7 +77,7 @@ EN_ONLY_META = {
         "blurb": "Base, beginner slope, lifts, runs and roads, in the order that works.",
         "faq": [
             ("Should I plan the lifts or the runs first?", "Plan them together, but start with the run. Decide what you want people to ski, then put the bottom of the lift where those runs end and the top where they begin."),
-            ("How many runs should one lift serve?", "At least two, and one of them easy. That spreads people out on the way down, and nobody gets stuck at the top."),
+            ("How many runs should one lift serve?", "At least two, so people spread out on the way down. If beginners can get on the lift, one of those runs should be easy, or they'll be stuck at the top."),
             ("Does a faster chairlift carry more people?", "Not always. What counts is how many seats leave each hour. Many fast lifts space their chairs further apart, so the ride is shorter but the line can be just as long."),
             ("Can I change the mountain itself in Chairline?", "Yes. You can raise, lower, smooth and flatten the ground, and dig a pond that freezes over."),
         ],
